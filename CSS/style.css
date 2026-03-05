@@ -1,22 +1,34 @@
-ul {
+.menu ul {
     padding: 0;
     margin: 0;
-    display: flex inline;
+    display: flex;
     justify-content: center;
     gap: 1rem;
-}
-
-li {
     list-style: none;
 }
 
-li a {
+.menu li a {
     text-decoration: none;
     color: #000;
     padding: 10px 15px;
     display: block;
     background-color: #f3f3f3;
     transition: 0.5s;
+    border-radius: 4px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 #presIndex{
@@ -30,4 +42,21 @@ li a {
 
 .contactoIndex {
     text-align: center;
+}
+
+main ul {
+    list-style: disc;
+    padding-left: 40px;
+    margin: 20px 0;
+}
+
+main ol {
+    list-style: decimal;
+    padding-left: 40px;
+    margin: 20px 0;
+}
+
+main li {
+    margin-bottom: 10px;
+    display: list-item;
 }
